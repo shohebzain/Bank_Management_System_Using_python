@@ -163,17 +163,6 @@ This project demonstrates:
 
 ---
 
-# 📸 Screenshots
-
-Add screenshots of:
-
-* Main Menu
-* Login Screen
-* Account Dashboard
-* Deposit & Withdrawal
-* Streamlit Interface (if available)
-
----
 
 # 🤝 Contributing
 
