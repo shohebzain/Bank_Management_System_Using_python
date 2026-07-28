@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![JSON](https://img.shields.io/badge/Database-JSON-yellow)
 ![OOP](https://img.shields.io/badge/OOP-Python-success)
-![License](https://img.shields.io/badge/License-MIT-green)
+![License](https://img.shields.io/badge/License-MIT-green) 
 
 </p>
 
